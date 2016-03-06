@@ -31,3 +31,9 @@ Suba as máquinas criadas utilizando o comando:
 *  **web**: máquina com tomcat7 para deploy da aplicação;
 *  **monitor**: máquina com nagios3 para monitoramento da aplicação;
 *  **build**: máquina com gitlab, sonarqube, jenkins e nexus para integração contínua da aplicação;
+
+
+***
+* [Michel Cordeiro](https://br.linkedin.com/in/michelcordeiro)
+* [blog - jcodehsell](https://jcodeshell.wordpress.com)
+* [@code_shell](https://twitter.com/code_shell)
